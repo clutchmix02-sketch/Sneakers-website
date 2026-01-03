@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sneakers Website</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header { background: #111; color: #fff; padding: 15px; text-align: center; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 20px; padding: 20px; }
+    .product { border: 1px solid #ddd; padding: 10px; text-align: center; }
+    .product img { width: 100%; height: 200px; object-fit: cover; }
+    button { background: black; color: white; border: none; padding: 10px; cursor: pointer; }
+    footer { background: #111; color: white; text-align: center; padding: 10px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sneakers Store</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="products">
+  <div class="product">
+    <img src="https://via.placeholder.com/300x200">
+    <h3>Nike Air</h3>
+    <p>₹2999</p>
+    <button>Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="https://via.placeholder.com/300x200">
+    <h3>Adidas Run</h3>
+    <p>₹2499</p>
+    <button>Add to Cart</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Sneakers Website</p>
+</footer>
+
+</body>
+</html>
